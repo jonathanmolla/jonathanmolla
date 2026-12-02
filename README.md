@@ -4,7 +4,7 @@
 
 I design circuit boards and the analog and power electronics on them, then bring them up on the bench. My projects cover Bluetooth audio hardware, discrete power conversion, and receiver front ends for wireline links.
 
-I'm the Power Systems Lead on the Schulich Press Start embedded hardware team, designing the power system for a handheld game console.
+
 
 [All repositories](https://github.com/jonathanmolla?tab=repositories)
 
